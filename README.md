@@ -3,7 +3,6 @@
 <p align="center">
   <a href="#about"><img alt="About" src="https://img.shields.io/badge/About-A3B8FA?style=for-the-badge"></a>
   <a href="#projects"><img alt="Projects" src="https://img.shields.io/badge/Projects-F9C34B?style=for-the-badge"></a>
-  <a href="#activity"><img alt="3D activity" src="https://img.shields.io/badge/3D%20activity-EC0B9C?style=for-the-badge"></a>
   <a href="#tools"><img alt="Tools" src="https://img.shields.io/badge/Tools-7FCBBB?style=for-the-badge"></a>
   <a href="#journey"><img alt="Journey" src="https://img.shields.io/badge/Journey-F07CA0?style=for-the-badge"></a>
   <a href="https://portfolio-nine-pink-9bd5zvqlzn.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge"></a>
@@ -30,15 +29,6 @@
   <a href="https://github.com/patelhashilkumar/spotify-clone"><img src="assets/card-spotify-clone.svg" alt="Spotify Clone: A practice music player with playlists, likes and uploads." width="49%"></a>
 </p>
 
-<p align="center"><b>Try them live</b></p>
-<p align="center">
-  <a href="https://huggingface.co/spaces/AD074890/ripe-or-not"><img alt="Ripe or Not demo" src="https://img.shields.io/badge/Ripe%20or%20Not%20demo-EC0B9C?style=for-the-badge"></a>
-  <a href="https://drone-sim-901y.onrender.com"><img alt="Drone Sim demo" src="https://img.shields.io/badge/Drone%20Sim%20demo-0EA5A4?style=for-the-badge"></a>
-  <a href="https://www.flostudio.co"><img alt="flostudio.co" src="https://img.shields.io/badge/flostudio.co-1A1A1A?style=for-the-badge"></a>
-  <a href="https://studio--studio-639994847-66f7a.us-central1.hosted.app/login"><img alt="MindWell demo" src="https://img.shields.io/badge/MindWell%20demo-2F9E44?style=for-the-badge"></a>
-  <a href="https://portfolio-nine-pink-9bd5zvqlzn.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-F76707?style=for-the-badge"></a>
-</p>
-
 <details>
 <summary><b>Ten more repositories</b> (click to open)</summary>
 
@@ -56,10 +46,6 @@
 | [Campus Calendar](https://github.com/patelhashilkumar/campus-calendar) | A month view with your own events |
 
 </details>
-
-<a name="activity"></a>
-
-<p align="center"><img src="assets/activity.svg" alt="3D graph of my GitHub contributions in the last year" width="100%"></p>
 
 <a name="tools"></a>
 

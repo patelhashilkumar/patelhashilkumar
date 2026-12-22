@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 140" role="img" aria-label="A page from my notebook"><style>
+.title{font:900 90px Georgia,'Times New Roman',serif;fill:#1A1A1A;letter-spacing:-2px}
+.head{font:900 46px Georgia,serif;fill:#1A1A1A}
+.card{font:900 31px Georgia,serif;fill:#1A1A1A}
+.hand{font:22px 'Segoe Print','Comic Sans MS','Bradley Hand',cursive;fill:#4A4642}
+.bold{font:700 22px 'Segoe Print','Comic Sans MS',cursive;fill:#1A1A1A}
+.num{font:900 40px Georgia,serif;fill:#1A1A1A}
+.mono{font:600 17px Consolas,'Courier New',monospace;fill:#1A1A1A}
+.drop{animation:drop .8s cubic-bezier(.22,1.4,.36,1) both;transform-box:fill-box;transform-origin:center}
+.dash{stroke-dasharray:12 10;animation:march 1.2s linear infinite}
+.glow{animation:blink 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.bob{animation:bob 4s ease-in-out infinite}
+@keyframes drop{from{opacity:0;transform:translateY(-40px) rotate(-8deg)}}
+@keyframes march{to{stroke-dashoffset:-22}}
+@keyframes blink{50%{transform:scale(1.18)}}
+@keyframes bob{50%{transform:translateY(-9px)}}
+@media (prefers-reduced-motion:reduce){.drop,.dash,.glow,.bob{animation:none}}
+</style><defs><pattern id="b" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#A3B8FA"/><path d="M28 0H0V28" fill="none" stroke="#7B83EB" stroke-width="1.5"/></pattern><pattern id="y" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#FFDA9C"/><path d="M28 0H0V28" fill="none" stroke="#F7A440" stroke-width="1.5"/></pattern><pattern id="m" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#C3EBE2"/><path d="M28 0H0V28" fill="none" stroke="#7FCBBB" stroke-width="1.5"/></pattern><pattern id="r" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#F7B6CB"/><path d="M28 0H0V28" fill="none" stroke="#F07CA0" stroke-width="1.5"/></pattern><marker id="a" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L11 6L1 11L4 6Z" fill="#1A1A1A"/></marker><clipPath id="c"><rect width="1280" height="140" rx="18"/></clipPath></defs><g clip-path="url(#c)"><rect width="1280" height="140" fill="#FAF6EF"/><path fill="url(#b)" d="M1280 0L860 0L876 16L930 6L936 29L990 19L996 42L1050 32L1056 55L1110 44L1116 68L1170 57L1176 81L1230 70L1236 93L1280 90Z"/><text class="head" x="40" y="62" >A page from my <tspan fill="#EC0B9C">notebook</tspan></text><text class="hand" x="42" y="102" >who I am and how I work</text><path class="dash" d="M42 122H470" stroke="#1A1A1A" stroke-width="3" fill="none"/></g></svg>

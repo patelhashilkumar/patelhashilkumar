@@ -1,24 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Hi, I&#x27;m Hashil">
-<style>
-.b{animation:float 6s ease-in-out infinite}
-.t{animation:rise .9s ease-out both}
-.s{animation:rise .9s .3s ease-out both}
-.u{transform-origin:120px 0;animation:grow 1s .5s ease-out both}
-.w{animation:drift 9s linear infinite}
-@keyframes float{50%{transform:translateY(-16px)}}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}}
-@keyframes grow{from{transform:scaleX(0)}}
-@keyframes drift{to{transform:translateX(-400px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}
-</style>
-<clipPath id="c"><rect width="1200" height="280" rx="18"/></clipPath>
-<g clip-path="url(#c)">
-<rect width="1200" height="280" fill="#FBF7EE"/>
-<g stroke="#E4DCC8"><path d="M0 40H1200"/><path d="M0 80H1200"/><path d="M0 120H1200"/><path d="M0 160H1200"/><path d="M0 200H1200"/><path d="M0 240H1200"/></g>
-<path d="M86 0V280" stroke="#4F6BED" stroke-width="3" opacity=".55"/>
-<path class="w" d="M0 252 q50 -22 100 0 t100 0 q50 -22 100 0 t100 0 q50 -22 100 0 t100 0 q50 -22 100 0 t100 0 q50 -22 100 0 t100 0 q50 -22 100 0 t100 0 q50 -22 100 0 t100 0 q50 -22 100 0 t100 0 V280H0Z" fill="#4F6BED" opacity=".14"/>
-<circle class="b" cx="1075" cy="80" r="48" fill="#4F6BED" opacity="0.18" style="animation-delay:-0s"/><circle class="b" cx="1122" cy="140" r="24" fill="#4F6BED" opacity="0.35" style="animation-delay:-2s"/><circle class="b" cx="1010" cy="190" r="16" fill="#4F6BED" opacity="0.3" style="animation-delay:-4s"/><circle class="b" cx="950" cy="66" r="9" fill="#4F6BED" opacity="0.45" style="animation-delay:-1s"/>
-<text class="t" x="120" y="138" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#1A1A1A">Hi, I&#x27;m Hashil</text>
-<rect class="u" x="120" y="162" width="160" height="8" rx="4" fill="#4F6BED"/>
-<text class="s" x="120" y="214" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#4A463D">I build web apps and machine learning projects</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" role="img" aria-label="Hi, I&#x27;m Hashil. I build web apps and machine learning projects."><style>
+.title{font:900 90px Georgia,'Times New Roman',serif;fill:#1A1A1A;letter-spacing:-2px}
+.head{font:900 46px Georgia,serif;fill:#1A1A1A}
+.card{font:900 31px Georgia,serif;fill:#1A1A1A}
+.hand{font:22px 'Segoe Print','Comic Sans MS','Bradley Hand',cursive;fill:#4A4642}
+.bold{font:700 22px 'Segoe Print','Comic Sans MS',cursive;fill:#1A1A1A}
+.num{font:900 40px Georgia,serif;fill:#1A1A1A}
+.mono{font:600 17px Consolas,'Courier New',monospace;fill:#1A1A1A}
+.drop{animation:drop .8s cubic-bezier(.22,1.4,.36,1) both;transform-box:fill-box;transform-origin:center}
+.dash{stroke-dasharray:12 10;animation:march 1.2s linear infinite}
+.glow{animation:blink 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.bob{animation:bob 4s ease-in-out infinite}
+@keyframes drop{from{opacity:0;transform:translateY(-40px) rotate(-8deg)}}
+@keyframes march{to{stroke-dashoffset:-22}}
+@keyframes blink{50%{transform:scale(1.18)}}
+@keyframes bob{50%{transform:translateY(-9px)}}
+@media (prefers-reduced-motion:reduce){.drop,.dash,.glow,.bob{animation:none}}
+</style><defs><pattern id="b" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#A3B8FA"/><path d="M28 0H0V28" fill="none" stroke="#7B83EB" stroke-width="1.5"/></pattern><pattern id="y" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#FFDA9C"/><path d="M28 0H0V28" fill="none" stroke="#F7A440" stroke-width="1.5"/></pattern><pattern id="m" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#C3EBE2"/><path d="M28 0H0V28" fill="none" stroke="#7FCBBB" stroke-width="1.5"/></pattern><pattern id="r" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#F7B6CB"/><path d="M28 0H0V28" fill="none" stroke="#F07CA0" stroke-width="1.5"/></pattern><marker id="a" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L11 6L1 11L4 6Z" fill="#1A1A1A"/></marker><clipPath id="c"><rect width="1280" height="460" rx="18"/></clipPath></defs><g clip-path="url(#c)"><rect width="1280" height="460" fill="#FAF6EF"/><path fill="url(#b)" d="M0 0L640 0L608 18L539 9L517 33L447 24L425 49L356 40L334 65L264 56L243 81L173 72L151 96L81 87L60 112L0 110Z"/><path fill="url(#y)" d="M1280 460L660 460L690 442L759 450L779 424L847 433L867 407L936 416L956 390L1024 398L1045 373L1113 381L1133 356L1201 364L1222 339L1280 340Z"/><g transform="translate(60 130) scale(1)"><g class="glow"><path d="M-14 30L-2 22M4 0L6 14M30 -6L22 10M106 0L96 14M126 30L110 36" stroke="#EC0B9C" stroke-width="6" stroke-linecap="round" fill="none"/></g><path d="M60 24C30 24 12 46 12 72C12 92 25 103 32 114C36 120 36 125 36 129H84C84 125 84 120 88 114C95 103 108 92 108 72C108 46 90 24 60 24Z" fill="#F9C34B"/><path d="M44 70L60 86L76 70M60 86V129" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="34" y="129" width="52" height="10" rx="5" fill="#A3B8FA"/><rect x="34" y="141" width="52" height="10" rx="5" fill="#EC0B9C"/><rect x="34" y="153" width="52" height="10" rx="5" fill="#A3B8FA"/><path d="M42 165H78C78 177 42 177 42 165Z" fill="#EC0B9C"/></g><text class="title" x="205" y="205" >Hi, I&#x27;m <tspan fill="#EC0B9C">Hashil</tspan></text><text class="hand" x="212" y="262" style="font-size:29px">I build web apps and machine learning projects</text><text class="hand" x="212" y="305" >B.Tech AI &amp; ML · Lovely Professional University</text><path class="dash" d="M212 330H700" stroke="#EC0B9C" stroke-width="4" fill="none"/><g transform="translate(935 55) rotate(-6 70.0 60.0)"><g class="drop" style="animation-delay:0.2s"><rect x="4" y="6" width="140" height="120" fill="#1A1A1A" opacity=".08"/><rect width="140" height="120" fill="#C3EBE2"/><rect x="40.0" y="-10" width="60" height="20" fill="#FFFDF6" opacity=".75"/><text class="num" x="16" y="58" >AI</text><text class="bold" x="16" y="96" >models</text></g></g><g transform="translate(1100 85) rotate(4 70.0 60.0)"><g class="drop" style="animation-delay:0.35s"><rect x="4" y="6" width="140" height="120" fill="#1A1A1A" opacity=".08"/><rect width="140" height="120" fill="#F9C34B"/><rect x="40.0" y="-10" width="60" height="20" fill="#FFFDF6" opacity=".75"/><text class="num" x="16" y="58" >Web</text><text class="bold" x="16" y="96" >apps</text></g></g><g transform="translate(950 215) rotate(3 70.0 60.0)"><g class="drop" style="animation-delay:0.5s"><rect x="4" y="6" width="140" height="120" fill="#1A1A1A" opacity=".08"/><rect width="140" height="120" fill="#F07CA0"/><rect x="40.0" y="-10" width="60" height="20" fill="#FFFDF6" opacity=".75"/><text class="num" x="16" y="58" >3D</text><text class="bold" x="16" y="96" >scenes</text></g></g><g transform="translate(1110 240) rotate(-5 70.0 60.0)"><g class="drop" style="animation-delay:0.6499999999999999s"><rect x="4" y="6" width="140" height="120" fill="#1A1A1A" opacity=".08"/><rect width="140" height="120" fill="#E7C1E1"/><rect x="40.0" y="-10" width="60" height="20" fill="#FFFDF6" opacity=".75"/><text class="num" x="16" y="58" >DSA</text><text class="bold" x="16" y="96" >practice</text></g></g><path class="dash" d="M720 385C800 430 870 390 915 350" fill="none" stroke="#1A1A1A" stroke-width="3.5" marker-end="url(#a)"/></g></svg>

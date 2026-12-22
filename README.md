@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Hashil
 
-<!--
-**patelhashilkumar/patelhashilkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student at Lovely Professional University. I build web apps and machine learning projects.
 
-Here are some ideas to get you started:
+[Portfolio](https://portfolio-nine-pink-9bd5zvqlzn.vercel.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What it does |
+|---|---|
+| [Ripe or Not](https://github.com/patelhashilkumar/fruit) | Identifies fruit and grades ripeness |
+| [Multi-Drone Path Optimizer](https://github.com/patelhashilkumar/drone-sim) | Plans 3D flight paths for several drones |
+| [Flo Studios](https://github.com/patelhashilkumar/flo-studios) | Studio website, [flostudio.co](https://www.flostudio.co) |
+| [MindWell](https://github.com/patelhashilkumar/mentalhealth) | AI-assisted mental wellness app |
+| [Sign Language Detector](https://github.com/patelhashilkumar/SignLanguage) | Reads hand signs from a webcam |
+
+## Tools I use
+
+Python, JavaScript, TypeScript, React, Next.js, Flask, PyTorch
